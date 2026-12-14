@@ -34,6 +34,7 @@
 <h2>💭 Currently:</h2>
 
 - 🔭 I'm currently working on **Security Tool Development**
+  - **Currently Building:** [evil-twin-detector](https://github.com/zerodayblitz/evil-twin-detector)
 - 🌱 I'm currently learning **Offsenive Security Tools & Scripting**
 - 💬 Ask me about **Python, Linux, Metasploit, Nmap**
 - 📫 How to reach me: [Contact](https://zerodayblitz.com/#contact)
@@ -51,6 +52,7 @@
 |:---|:---|
 | **AI & Machine Learning** | <a href="https://www.anthropic.com/claude" target="_blank"><img src="https://img.shields.io/badge/Claude-7C3AED?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/></a>
 | **Programming & Scripting** | <a href="https://www.python.org" target="_blank"><img src="https://skillicons.dev/icons?i=python" alt="Python"/></a>
+| **Reconnaissance & OSINT** | <a href="https://github.com/laramies/theHarvester" target="_blank"><img src="https://img.shields.io/badge/theHarvester-1A5276?style=for-the-badge" alt="theHarvester"/></a> <a href="https://github.com/aboul3la/Sublist3r" target="_blank"><img src="https://img.shields.io/badge/Sublist3r-4A235A?style=for-the-badge" alt="Sublist3r"/></a> <a href="https://github.com/urbanadventurer/WhatWeb" target="_blank"><img src="https://img.shields.io/badge/WhatWeb-6E2C00?style=for-the-badge" alt="WhatWeb"/></a> <a href="https://github.com/EnableSecurity/wafw00f" target="_blank"><img src="https://img.shields.io/badge/wafw00f-7D6608?style=for-the-badge" alt="wafw00f"/></a> <a href="https://github.com/darkoperator/dnsrecon" target="_blank"><img src="https://img.shields.io/badge/dnsrecon-145A32?style=for-the-badge" alt="dnsrecon"/></a>
 | **Web & API Pentesting** | <a href="https://github.com/OJ/gobuster" target="_blank"><img src="https://img.shields.io/badge/Gobuster-2C3E50?style=for-the-badge" alt="Gobuster"/></a>
 | **Network & Infrastructure Pentesting** | <a href="https://www.kali.org/" target="_blank"><img src="https://skillicons.dev/icons?i=kali" alt="Kali Linux"/></a>   <a href="https://nmap.org/" target="_blank" rel="noreferrer"> <img src="https://nmap.org/images/sitelogo.png" alt="nmap" width="40" height="40"/> </a>
 | **Malware & Reverse Engineering** | <a href="https://www.virustotal.com" target="_blank"><img src="https://img.shields.io/badge/VirusTotal-4A90E2?style=for-the-badge&logo=virustotal&logoColor=white" alt="VirusTotal"/></a> |
