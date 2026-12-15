@@ -33,18 +33,16 @@
 </p>
 <h3>💭 Currently:</h3>
 
-- 🔭 I'm currently working on **security tool development**
+- 🛠️ Working on **security tool development**
   - **Currently Building:** [evil-twin-detector](https://github.com/zerodayblitz/evil-twin-detector)
-- 🌱 I'm currently learning **offensive security tooling, programming, & AL/ML (Security)**
+- 🌱 Learning **offensive security tooling, programming, & AL/ML (Security)**
 - 📚 **Studying for:** [**INE eJPT**](https://ine.com/security/certifications/ejpt-certification)
-- 📫 How to reach me: [Contact](https://zerodayblitz.com/#contact)
 <h3>📋 Certifications:</h3>
 
   - [**CompTIA Security+**](https://www.credly.com/badges/388e178b-cfed-4789-b330-1239384a8241/public_url)
   - [**ISC2 CC**](https://www.credly.com/badges/1a9614c1-0b83-495b-b6a5-a0417ca0d559/public_url)
   - [**Google Cybersecurity Professional Certificate**](https://coursera.org/share/265a2098281ffa4ab7ce16255ac51a03)
-
-<h2 align="left">🛠️ Languages and Tools:</h2>
+<h2 align="left">🔩 Languages and Tools:</h2>
 
 | Category | Technologies & Tools |
 |:---|:---|
