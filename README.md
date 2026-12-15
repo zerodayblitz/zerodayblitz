@@ -1,4 +1,4 @@
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=zerodayblitz&label=Profile%20views&color=0e75b6&style=flat" alt="zerodayblitz" /> </p>
+<p align="right"> <img src="https://komarev.com/ghpvc/?username=zerodayblitz&label=Profile%20views&color=0e75b6&style=flat" alt="zerodayblitz" /> </p>
 <p align="center">
   <!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
   <a href="https://github.com/zerodayblitz/readme-typing-svg">
@@ -6,13 +6,13 @@
 </p>
 <div align="center">
   <a href="https://zerodayblitz.com">
-    <img src="https://media.tenor.com/zzntm2_9B3gAAAAC/hacker.gif" alt="MasterHead">
+    <img src="https://media.tenor.com/zzntm2_9B3gAAAAC/hacker.gif" alt="MasterHead" width="450">
   </a>
 </div>
 
-<h2 align="center">Hi👋, I'm Angel Santiago <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"> </h2>
-<h3 align="center">I'm a Cybersecurity student from New York City!</h3>
+<h3 align="center">Hi👋, I'm Angel Santiago. I'm a cybersecurity major @ NYC College of Technology! </h3>
 
+---
 <h3 align="left">🤳Connect with me:</h3>
 <p align="left">
   <a href="https://www.linkedin.com/in/angel-santiago-b36295295/" target="_blank">
@@ -31,20 +31,18 @@
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" height="40"/>
   </a>
 </p>
-<h2>💭 Currently:</h2>
+<h3>💭 Currently:</h3>
 
-- 🔭 I'm currently working on **Security Tool Development**
+- 🔭 I'm currently working on **security tool development**
   - **Currently Building:** [evil-twin-detector](https://github.com/zerodayblitz/evil-twin-detector)
-- 🌱 I'm currently learning **Offsenive Security Tools & Scripting**
-- 💬 Ask me about **Python, Linux, Metasploit, Nmap**
+- 🌱 I'm currently learning **offensive security tooling, programming, & AL/ML (Security)**
+- 📚 **Studying for:** [**INE eJPT**](https://ine.com/security/certifications/ejpt-certification)
 - 📫 How to reach me: [Contact](https://zerodayblitz.com/#contact)
+<h3>📋 Certifications:</h3>
 
-<h2>📄 Certifications:</h2>
-
-  - [ISC2 CC](https://www.credly.com/badges/1a9614c1-0b83-495b-b6a5-a0417ca0d559/public_url)
-  - [Google Cybersecurity Professional Certificate](https://coursera.org/share/265a2098281ffa4ab7ce16255ac51a03)
-  - [CompTIA Security+](https://www.credly.com/badges/388e178b-cfed-4789-b330-1239384a8241/public_url)
-  - **Studying for:** [iNE eJPT](https://ine.com/security/certifications/ejpt-certification)
+  - [**CompTIA Security+**](https://www.credly.com/badges/388e178b-cfed-4789-b330-1239384a8241/public_url)
+  - [**ISC2 CC**](https://www.credly.com/badges/1a9614c1-0b83-495b-b6a5-a0417ca0d559/public_url)
+  - [**Google Cybersecurity Professional Certificate**](https://coursera.org/share/265a2098281ffa4ab7ce16255ac51a03)
 
 <h2 align="left">🛠️ Languages and Tools:</h2>
 
