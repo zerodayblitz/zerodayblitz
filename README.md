@@ -37,6 +37,7 @@
   - **Currently Building:** [evil-twin-detector](https://github.com/zerodayblitz/evil-twin-detector)
 - 🌱 Learning **offensive security tooling, programming, & AL/ML (Security)**
 - 📚 **Studying for:** [**INE eJPT**](https://ine.com/security/certifications/ejpt-certification)
+  - **[See documentation & progress here](https://github.com/zerodayblitz/offsec-notes/tree/main/ejpt)**
 <h3>📋 Certifications:</h3>
 
   - [**CompTIA Security+**](https://www.credly.com/badges/388e178b-cfed-4789-b330-1239384a8241/public_url)
